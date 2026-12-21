@@ -15,7 +15,7 @@ const PRICE_RULES: PriceRuleLike[] = [
 describe("calcPrice", () => {
   it("tính giá thường trong khung 05:00–17:00", () => {
     const result = calcPrice(PRICE_RULES, vnTime(2026, 12, 21, 9), vnTime(2026, 12, 21, 11));
-    expect(result).toEqual({ ok: true, totalPrice: 999_000 });
+    expect(result).toEqual({ ok: true, totalPrice: 160_000 });
   });
 
   it("tính giá giờ vàng trong khung 17:00–22:00", () => {
